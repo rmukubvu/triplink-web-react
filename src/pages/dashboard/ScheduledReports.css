@@ -1,0 +1,134 @@
+.scheduled-reports {
+  padding: 0;
+}
+
+.scheduled-reports .card-header h5 {
+  margin: 0;
+  font-weight: 600;
+}
+
+.scheduled-reports .table th {
+  border-top: none;
+  font-weight: 600;
+  background-color: #f8f9fa;
+}
+
+.scheduled-reports .badge {
+  font-size: 0.75rem;
+  padding: 0.375rem 0.75rem;
+}
+
+.scheduled-reports .dropdown-toggle {
+  border: 1px solid #dee2e6;
+  background-color: #ffffff;
+  color: #6c757d;
+}
+
+.scheduled-reports .dropdown-toggle:hover,
+.scheduled-reports .dropdown-toggle:focus {
+  background-color: #e9ecef;
+  border-color: #adb5bd;
+}
+
+.scheduled-reports .modal-lg {
+  max-width: 800px;
+}
+
+.scheduled-reports .nav-tabs {
+  border-bottom: 2px solid #e9ecef;
+}
+
+.scheduled-reports .nav-tabs .nav-link {
+  border: none;
+  border-bottom: 3px solid transparent;
+  padding: 0.75rem 1rem;
+  font-weight: 500;
+}
+
+.scheduled-reports .nav-tabs .nav-link.active {
+  background-color: transparent;
+  border-bottom-color: #0d6efd;
+  color: #0d6efd;
+}
+
+.scheduled-reports .form-label {
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.scheduled-reports .recipient-row {
+  background-color: #f8f9fa;
+  border-radius: 0.375rem;
+  padding: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.scheduled-reports .execution-status-success {
+  color: #198754;
+}
+
+.scheduled-reports .execution-status-failed {
+  color: #dc3545;
+}
+
+.scheduled-reports .execution-status-running {
+  color: #fd7e14;
+}
+
+.scheduled-reports .empty-state {
+  text-align: center;
+  padding: 3rem 1rem;
+}
+
+.scheduled-reports .empty-state h5 {
+  color: #6c757d;
+  margin-bottom: 1rem;
+}
+
+.scheduled-reports .empty-state p {
+  color: #adb5bd;
+  margin-bottom: 1.5rem;
+}
+
+/* Status indicators */
+.scheduled-reports .status-indicator {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+}
+
+.scheduled-reports .status-indicator::before {
+  content: '';
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.scheduled-reports .status-active::before {
+  background-color: #198754;
+}
+
+.scheduled-reports .status-paused::before {
+  background-color: #6c757d;
+}
+
+.scheduled-reports .status-error::before {
+  background-color: #dc3545;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .scheduled-reports .table-responsive {
+    font-size: 0.875rem;
+  }
+  
+  .scheduled-reports .modal-lg {
+    max-width: 95%;
+    margin: 1rem auto;
+  }
+  
+  .scheduled-reports .card-body {
+    padding: 1rem 0.75rem;
+  }
+}
